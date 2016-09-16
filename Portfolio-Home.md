@@ -7,6 +7,8 @@ By Kenyon Prater
 ##Table of Contents
 
 - [September](#september)
+- [September](#september)
+- [September](#september)
 
 ---
 

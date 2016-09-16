@@ -7,8 +7,14 @@ By Kenyon Prater
 ##Table of Contents
 
 - [September](#september)
-- [September](#september)
-- [September](#september)
+- [October](#october)
+- [November](#november)
+- [December](#december)
+- [January](#january)
+- [February](#february)
+- [March](#march)
+- [April](#april)
+- [June](#june)
 
 ---
 

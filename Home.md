@@ -19,7 +19,7 @@ By Kenyon Prater
 ---
 
 ##September
-[September Logs](https://github.com/KenyonPrater/MechatronicsPortfolio/wiki/September-Logs)
+[September Logs](September-Logs)
 ##October
 
 ##November

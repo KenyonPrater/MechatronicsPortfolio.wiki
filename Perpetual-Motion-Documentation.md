@@ -6,7 +6,8 @@ Defining a function
 ```javascript
 Scene1.prototype.lifterUpFunction = function () { // Define a function that the button will call when touched
   PERPETUALMOTION.master.events.raiseLifter(); // Call an event on the arduino
-};```
+};
+```
 
 Creating the button
 ```javascript

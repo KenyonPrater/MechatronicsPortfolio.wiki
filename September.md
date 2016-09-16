@@ -1,0 +1,55 @@
+# September 2016
+
+Mechatronics Project
+Kenyon Prater
+
+---
+
+## Student Logs
+
+### 09/06/2016
+
+Today I worked with Anna on finishing our event-based program for the two 
+different sample projects. Both of them now work with debug.py. I am also
+helping other people with github and creating their student logs. If I
+have time after that I'll work on my stepper motor side project, but that
+is a low priority. I came in 4 periods today (first, third, fifth, sixth)
+
+### 09/07/2016
+
+Today I worked on fixing some minor bugs with the two hardware programs.
+I was mostly done so I started working on the stepper motor midi reader,
+which is now complete. It is composed of two parts: a python file that
+reads midis and outputs an array of the topmost note of the midi, which
+is roughly the melody (usually). I've used it to play such classic songs
+as Never Gonna Give You Up and the Mario theme, because I have great
+taste in music /s.
+
+### 09/09/2016
+
+Today we started learning the UI section and how to use it. I'm working
+on understanding the inner workings of the libraries, which are not
+super well commented. Other than that I've worked a bit on a custom UI.
+
+### 09/12/2016
+
+Today we learned about the manager class and communicating between the
+HTML/Javascript UI, the node server, and the arduinos. I don't understand
+it yet, but hopefully I'll get the time to read the code. I'm still
+working on a basic piano UI that I'll eventually merge with the stepper
+motor singing project.
+
+### 09/13/2016
+
+Continued working on the project from yesterday. Progress is slow right
+now but I'm hopeful I can get it working soon.
+
+### 09/14/2016
+
+Worked instead on UI for perpetual motion, that works and I took a video.
+Tomorrow, I'll comment that code and if we don't have other stuff to do,
+work on my stepper motor project UI as well.
+
+### 09/16/2016
+
+Worked on commenting code, also set up this wiki. After that, I'll begin work on making an arcade project so I can (finally) start working on the actual arcades.

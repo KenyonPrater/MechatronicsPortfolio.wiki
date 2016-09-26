@@ -20,7 +20,7 @@ By Kenyon Prater
 
 ##September
 [September Logs](September-Logs)
-[Perpetual Motion](Perpetual-Motion-Docs)
+[Perpetual Motion](Perpetual-Motion-Documentation)
 ##October
 
 ##November

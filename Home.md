@@ -19,8 +19,10 @@ By Kenyon Prater
 ---
 
 ##September
-[September Logs](September-Logs)
-[Perpetual Motion](Perpetual-Motion-Documentation)
+
+- [September Logs](September-Logs)
+- [Perpetual Motion](Perpetual-Motion-Documentation)
+
 ##October
 
 ##November

@@ -53,3 +53,24 @@ work on my stepper motor project UI as well.
 ### 09/16/2016
 
 Worked on commenting code, also set up this wiki. After that, I'll begin work on making an arcade project so I can (finally) start working on the actual arcades.
+
+### 09/19/2016
+
+Worked on UI for robot arm, which works now.
+
+### 9/20/2016
+
+Worked on Arcade project UI with actual title and menu screens and stuff.
+
+### 9/21/2016
+
+Lost my UI for robot arm, redid that and nearly finished Arcade UI. Everything works, just minor polishing.
+
+### 9/23/2016
+
+Added demo and help buttons to both menus. Arcade UI almost done.
+
+### 9/26/16
+
+Worked on Piano arduino code to play a stepper motor keyboard. It works, but no UI just yet.
+

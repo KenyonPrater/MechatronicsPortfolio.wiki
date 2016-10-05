@@ -74,3 +74,14 @@ Added demo and help buttons to both menus. Arcade UI almost done.
 
 Worked on Piano arduino code to play a stepper motor keyboard. It works, but no UI just yet.
 
+### 9/27/16
+
+Ken and Nate got the Piano UI working, we updated it some and tried to fix some bugs.
+
+### 9/28/16
+
+Started work on Console 12!! Today I spent mostly working on finding the things that need to be fixed or done before Console 12 is complete. We made a todo list that contains everything we have to do, see [TODO-List](TODO-List). There's a lot to do, but thankfully most of the programming is already done. Our console has four games: The Kundts tube (pronounced KOONTS, not the other way), the Chlandi Plates, the wave, and the maze. All of them have things that need to be fixed.
+
+### 9/29/16
+
+Went on a trip!! Saw the Autodesk gallery, Exploratorium, etc. The Exploratorium was great as always. One thing I noticed there was that their demonstrations were a lot more segmented - there was no ballcheck or anything of the sort. I feel like the ballcheck doesn't add to the consoles as a whole - it just makes people wait while the ball gets to the right place. Perhaps we can remove it somehow

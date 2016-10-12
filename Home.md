@@ -25,6 +25,7 @@ By Kenyon Prater
 
 ##October
 - [October Logs](October-Logs)
+
 ##November
 
 ##December

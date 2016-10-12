@@ -24,7 +24,7 @@ By Kenyon Prater
 - [Perpetual Motion](Perpetual-Motion-Documentation)
 
 ##October
-
+- [October Logs](October-Logs)
 ##November
 
 ##December
